@@ -40,7 +40,6 @@ with fileinput.input() as lines:
 funcs = []
 for btn in btns.split():
     d = TOKEN.fullmatch(btn).groupdict()
-#    print(d)
     if d['bksp']:
         funcs.append(bksp)
     elif d['oct']:
